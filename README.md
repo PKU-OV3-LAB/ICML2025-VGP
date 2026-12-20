@@ -33,6 +33,37 @@ Extensive experiments demonstrate our method significantly improves ViG’s tran
  The center patch (red star) is randomly selected from the primary semantic region, with neighboring patches (blue dot) linked via edges. PCA is applied to patches from the same image group (a, b), mapping the first three components to the RGB color channels. Despite variations in shape, texture, and color, the ViG graph effectively connects semantically related object parts. These connected regions share common principal components, demonstrating a low-rank structure. Background regions are filtered out by thresholding the first principal component.
 
 
+## Research overview
+
+How can a frozen vision GNN adapt when both graph topology and patch features carry semantics? VGP introduces SeLo-Graph, SeLo-Edge and SeLo-Node prompts. Virtual nodes capture longer-range interactions, while low-rank components modulate messages and features on the existing graph.
+
+## Quick start
+
+After [installation](#environment) and [dataset preparation](#dataset), run from the repository root with CIFAR-100 under the data root:
+
+```bash
+mkdir -p pretrained_bases
+curl -fL https://github.com/huawei-noah/Efficient-AI-Backbones/releases/download/pyramid-vig/pvig_m_im21k_90e.pth -o pretrained_bases/pvig_m_im21k_90e.pth
+python main.py --data_dir ./data --dataset cifar100 --exp_name cifar100_vgp --model pvig_lor_gp_m_224_gelu --pretrain_path pretrained_bases/pvig_m_im21k_90e.pth --lr 0.0010 --pretrained --peft
+```
+This initializes a pretrained backbone and trains task-specific prompts; the download is not a tuned CIFAR-100 checkpoint.
+
+## Selected results
+
+Table 1 · Pyramid ViG-M; top-1 accuracy (%), reported mean across ten datasets. Selected datasets below; the mean is not the mean of the displayed columns.
+
+| Method | CUB-200 | CIFAR-100 | SVHN | Ten-set mean |
+| --- | --- | --- | --- | --- |
+| Full Fine-Tuning | 89.0 | 89.2 | 91.7 | 89.0 |
+| VGP (Ours) | 87.4 | 89.7 | 96.9 | 89.6 |
+
+[Experimental data](docs/data/results.json) · [Paper metadata](research.json) · [Model card](https://huggingface.co/zxAi/VGP) · [Publication](https://proceedings.mlr.press/v267/ai25b.html).
+
+Image classification on Pyramid ViG-M and non-visual graph tasks on a GIN were evaluated separately. ViT-B rows are reference results for a different backbone.
+
+**Related papers.** [GAPrompt](https://github.com/PKU-OV3-LAB/ICML2025-GAPrompt) · [GAPrompt++](https://github.com/PKU-OV3-LAB/GAPromptPlus) · [3R-Adapter](https://github.com/PKU-OV3-LAB/3R-Adapter).
+
+
 ## Main Results
 Head-tuning adaptation performance of various methods across ten datasets using the pyramid ViG model pre-trained on ImageNet-21k, with classification accuracy (%) reported. For reference, state-of-the-art visual prompting methods applied to ViT models pre-trained on ImageNet-21k are also included. 
 <p align="center"><img src="files/vision-result.png" width="60%"></p>
@@ -68,7 +99,7 @@ The pre-trained backbones are provided below. In our main result table, the pyra
 ## Environment
 Create a conda environment and install basic dependencies:
 ```bash
-git clone git@github.com:zhoujiahuan1991/ICML2025-VGP.git
+git clone https://github.com/PKU-OV3-LAB/ICML2025-VGP.git
 cd ICML2025-VGP
 
 # Not necessary

@@ -1,0 +1,57 @@
+{
+  "title": "Vision Graph Prompting via Semantic Low-Rank Decomposition",
+  "authors": [
+    "Zixiang Ai",
+    "Zichen Liu",
+    "Jiahuan Zhou"
+  ],
+  "venue": "ICML 2025",
+  "arxiv": "2505.04121",
+  "publication": "https://proceedings.mlr.press/v267/ai25b.html",
+  "project": "https://pku-ov3-lab.github.io/ICML2025-VGP/",
+  "code": "https://github.com/PKU-OV3-LAB/ICML2025-VGP",
+  "topic_keywords": [
+    "vision-gnn",
+    "graph-neural-networks",
+    "visual-prompting",
+    "parameter-efficient-fine-tuning",
+    "image-classification",
+    "icml-2025"
+  ],
+  "model_card": "MODEL_CARD.md",
+  "datasets": [],
+  "related_work": [
+    "https://github.com/PKU-OV3-LAB/ICML2025-GAPrompt",
+    "https://github.com/PKU-OV3-LAB/GAPromptPlus",
+    "https://github.com/PKU-OV3-LAB/3R-Adapter"
+  ],
+  "selected_results": {
+    "protocol": "Table 1 · Pyramid ViG-M; top-1 accuracy (%), reported mean across ten datasets. Selected datasets below; the mean is not the mean of the displayed columns.",
+    "columns": [
+      "Method",
+      "CUB-200",
+      "CIFAR-100",
+      "SVHN",
+      "Ten-set mean"
+    ],
+    "rows": [
+      [
+        "Full Fine-Tuning",
+        89.0,
+        89.2,
+        91.7,
+        89.0
+      ],
+      [
+        "VGP (Ours)",
+        87.4,
+        89.7,
+        96.9,
+        89.6
+      ]
+    ],
+    "full_results": "docs/data/results.json"
+  },
+  "weight_availability": "No task-tuned VGP vision checkpoint is linked in the release. [Pyramid ViG-M](https://github.com/huawei-noah/Efficient-AI-Backbones/releases/download/pyramid-vig/pvig_m_im21k_90e.pth) is an upstream initialization; [GIN pretraining archives](https://github.com/zhoujiahuan1991/ICML2025-VGP/releases/tag/pre-trained-weights) serve the separate graph experiments.",
+  "hugging_face_model_card": "https://huggingface.co/zxAi/VGP"
+}
