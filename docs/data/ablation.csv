@@ -1,0 +1,44 @@
+table,setting,metric_or_dataset,value
+component_ablation,Linear probing,CUB,76.2
+component_ablation,Linear probing,GTSRB,77.4
+component_ablation,+ SeLo-Graph,CUB,81.9
+component_ablation,+ SeLo-Graph,GTSRB,86.9
+component_ablation,+ SeLo-Edge,CUB,85.3
+component_ablation,+ SeLo-Edge,GTSRB,93.0
+component_ablation,+ SeLo-Node,CUB,87.4
+component_ablation,+ SeLo-Node,GTSRB,98.1
+rank_ablation,r=4,params_m_cub,1.5
+rank_ablation,r=4,CUB,85.8
+rank_ablation,r=4,CIFAR-100,89.1
+rank_ablation,r=4,GTSRB,97.6
+rank_ablation,r=4,SVHN,96.3
+rank_ablation,r=8,params_m_cub,1.7
+rank_ablation,r=8,CUB,86.2
+rank_ablation,r=8,CIFAR-100,89.2
+rank_ablation,r=8,GTSRB,97.7
+rank_ablation,r=8,SVHN,96.5
+rank_ablation,r=16,params_m_cub,2.1
+rank_ablation,r=16,CUB,86.7
+rank_ablation,r=16,CIFAR-100,89.5
+rank_ablation,r=16,GTSRB,98.0
+rank_ablation,r=16,SVHN,96.9
+rank_ablation,r=32,params_m_cub,2.9
+rank_ablation,r=32,CUB,87.4
+rank_ablation,r=32,CIFAR-100,89.7
+rank_ablation,r=32,GTSRB,98.1
+rank_ablation,r=32,SVHN,96.9
+rank_ablation,r=64,params_m_cub,4.49
+rank_ablation,r=64,CUB,87.2
+rank_ablation,r=64,CIFAR-100,89.8
+rank_ablation,r=64,GTSRB,97.9
+rank_ablation,r=64,SVHN,96.7
+rank_ablation,r=128,params_m_cub,7.69
+rank_ablation,r=128,CUB,86.5
+rank_ablation,r=128,CIFAR-100,89.6
+rank_ablation,r=128,GTSRB,97.8
+rank_ablation,r=128,SVHN,96.2
+rank_ablation,r=384,params_m_cub,20.49
+rank_ablation,r=384,CUB,86.1
+rank_ablation,r=384,CIFAR-100,89.3
+rank_ablation,r=384,GTSRB,97.6
+rank_ablation,r=384,SVHN,95.8

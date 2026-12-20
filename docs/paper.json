@@ -1,0 +1,177 @@
+{
+  "title": "Vision Graph Prompting via Semantic Low-Rank Decomposition",
+  "authors": [
+    "Zixiang Ai",
+    "Zichen Liu",
+    "Jiahuan Zhou"
+  ],
+  "affiliation": "Wangxuan Institute of Computer Technology, Peking University",
+  "venue": "ICML 2025",
+  "series": "Proceedings of Machine Learning Research",
+  "volume": 267,
+  "pages": "809–821",
+  "bibtex_key": "pmlr-v267-ai25b",
+  "publisher_url": "https://proceedings.mlr.press/v267/ai25b.html",
+  "publisher_pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/ai25b/ai25b.pdf",
+  "arxiv_id": "2505.04121",
+  "code": "https://github.com/PKU-OV3-LAB/ICML2025-VGP",
+  "abstract": "Vision GNN (ViG) demonstrates superior performance by representing images as graph structures, providing a more natural way to capture irregular semantic patterns beyond traditional grid or sequence-based representations. To efficiently adapt ViG to downstream tasks, parameter-efficient fine-tuning techniques like visual prompting become increasingly essential. However, existing prompting methods are primarily designed for Transformer-based models, neglecting the rich topological relationships among nodes and edges in graph-based representations, limiting their capacity to model complex semantics. In this paper, we propose Vision Graph Prompting (VGP), a novel framework tailored for vision graph structures. Our core insight reveals that semantically connected components in the graph exhibit low-rank properties. Building on this observation, we introduce a semantic low-rank prompting method that decomposes low-rank semantic features and integrates them with prompts on vision graph topologies, capturing both global structural patterns and fine-grained semantic dependencies. Extensive experiments demonstrate our method significantly improves ViG’s transfer performance on diverse downstream tasks, achieving results comparable to full fine-tuning while maintaining parameter efficiency.",
+  "summary": "In this paper, we propose Vision Graph Prompting (VGP), a novel framework tailored for vision graph structures. Our core insight reveals that semantically connected components in the graph exhibit low-rank properties.",
+  "keywords": [
+    "Vision GNN",
+    "visual prompting",
+    "graph prompting",
+    "parameter-efficient fine-tuning",
+    "semantic low-rank decomposition",
+    "image classification"
+  ],
+  "claims": [
+    {
+      "claim": "On ten vision datasets, VGP averages 89.6% classification accuracy versus 89.0% for full fine-tuning and 84.6% for InsVP on Pyramid ViG-M.",
+      "published_table": 1,
+      "pdf_page": 6,
+      "evidence": "experiments.html#table-1"
+    },
+    {
+      "claim": "With the same ViG-M backbone, VGP uses 2.61M trainable parameters versus 48.68M for full fine-tuning; inference FLOPs are 9.22G versus 8.94G.",
+      "published_table": 5,
+      "pdf_page": 12,
+      "evidence": "experiments.html#table-5"
+    },
+    {
+      "claim": "On nine graph benchmarks with a 5-layer GIN, VGP averages 76.39 versus 74.54 for GPF-Plus and 72.72 for full fine-tuning.",
+      "published_table": 2,
+      "pdf_page": 7,
+      "evidence": "experiments.html#table-2"
+    }
+  ],
+  "limitations": [
+    "ViT-B is a separate reference block, not a backbone-controlled comparison.",
+    "Detection and segmentation are not evaluated. The paper tests image classification, molecular graphs and protein function prediction."
+  ],
+  "resources": {
+    "checkpoints": {
+      "vision_backbone": "https://github.com/huawei-noah/Efficient-AI-Backbones/releases/download/pyramid-vig/pvig_m_im21k_90e.pth",
+      "graph_backbones": "https://github.com/zhoujiahuan1991/ICML2025-VGP/releases/tag/pre-trained-weights"
+    },
+    "tables": "data/results.json",
+    "bibtex": "citations.bib",
+    "appendix": "experiments.html",
+    "openreview": "https://openreview.net/forum?id=rsegDeiPt9",
+    "paper_images": "data/crops.json"
+  },
+  "method": {
+    "components": [
+      "SeLo-Graph Prompt",
+      "SeLo-Edge Prompt",
+      "SeLo-Node Prompt"
+    ],
+    "backbone_vision": "Pyramid ViG-M",
+    "rank": 32,
+    "alpha": 0.2,
+    "beta": 0.2,
+    "backbone_graph": "5-layer GIN"
+  },
+  "source_images": {
+    "fig-1": {
+      "paper_page": 1,
+      "image": "assets/paper/fig-1.png",
+      "anchor": "experiments.html#fig-1"
+    },
+    "fig-2": {
+      "paper_page": 3,
+      "image": "assets/paper/fig-2.png",
+      "anchor": "experiments.html#fig-2"
+    },
+    "fig-3": {
+      "paper_page": 4,
+      "image": "assets/paper/fig-3.png",
+      "anchor": "experiments.html#fig-3"
+    },
+    "fig-4": {
+      "paper_page": 8,
+      "image": "assets/paper/fig-4.png",
+      "anchor": "experiments.html#fig-4"
+    },
+    "fig-5": {
+      "paper_page": 13,
+      "image": "assets/paper/fig-5.png",
+      "anchor": "experiments.html#fig-5"
+    },
+    "table-1": {
+      "paper_page": 6,
+      "image": "assets/paper/table-1.png",
+      "anchor": "experiments.html#table-1"
+    },
+    "table-2": {
+      "paper_page": 7,
+      "image": "assets/paper/table-2.png",
+      "anchor": "experiments.html#table-2"
+    },
+    "table-3": {
+      "paper_page": 8,
+      "image": "assets/paper/table-3.png",
+      "anchor": "experiments.html#table-3"
+    },
+    "table-4": {
+      "paper_page": 8,
+      "image": "assets/paper/table-4.png",
+      "anchor": "experiments.html#table-4"
+    },
+    "table-5": {
+      "paper_page": 12,
+      "image": "assets/paper/table-5.png",
+      "anchor": "experiments.html#table-5"
+    },
+    "table-6": {
+      "paper_page": 12,
+      "image": "assets/paper/table-6.png",
+      "anchor": "experiments.html#table-6"
+    }
+  },
+  "evidence_notes": [
+    {
+      "topic": "Geometric observation",
+      "statement": "At an error threshold of 0.25, the estimated effective ranks are about 50 on CUB and 60 on Flowers out of 768 feature dimensions. This estimate is distinct from the learned prompt configuration, which uses rank 32.",
+      "evidence": [
+        "experiments.html#fig-5",
+        "experiments.html#table-4"
+      ]
+    },
+    {
+      "topic": "Reported comparison",
+      "statement": "On ten vision datasets, VGP averages 89.6% classification accuracy versus 89.0% for full fine-tuning and 84.6% for InsVP on Pyramid ViG-M.",
+      "evidence": [
+        "experiments.html#table-1"
+      ]
+    },
+    {
+      "topic": "Reported comparison",
+      "statement": "With the same ViG-M backbone, VGP uses 2.61M trainable parameters versus 48.68M for full fine-tuning; inference FLOPs are 9.22G versus 8.94G.",
+      "evidence": [
+        "experiments.html#table-5"
+      ]
+    },
+    {
+      "topic": "Reported comparison",
+      "statement": "On nine graph benchmarks with a 5-layer GIN, VGP averages 76.39 versus 74.54 for GPF-Plus and 72.72 for full fine-tuning.",
+      "evidence": [
+        "experiments.html#table-2"
+      ]
+    },
+    {
+      "topic": "Comparison protocol",
+      "statement": "ViT-B and ViG-M are separate backbone groups. Full fine-tuning is higher on four of the ten vision datasets; on the graph suite, GPF-Plus leads on SIDER and MUV.",
+      "evidence": [
+        "experiments.html#table-1",
+        "experiments.html#table-2"
+      ]
+    }
+  ],
+  "bibliography": {
+    "format": "application/x-bibtex",
+    "file": "citations.bib",
+    "publication_record": "https://proceedings.mlr.press/v267/ai25b.html"
+  },
+  "source_passages": "data/passages.json"
+}
