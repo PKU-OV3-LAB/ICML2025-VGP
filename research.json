@@ -8,7 +8,7 @@
   "venue": "ICML 2025",
   "arxiv": "2505.04121",
   "publication": "https://proceedings.mlr.press/v267/ai25b.html",
-  "project": "https://pku-ov3-lab.github.io/ICML2025-VGP/",
+  "project": "https://azx030512.github.io/papers/vgp/",
   "code": "https://github.com/PKU-OV3-LAB/ICML2025-VGP",
   "topic_keywords": [
     "vision-gnn",

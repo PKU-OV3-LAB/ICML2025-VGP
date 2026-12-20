@@ -14,7 +14,7 @@ library_name: pytorch
 
 How can a frozen vision GNN adapt when both graph topology and patch features carry semantics? VGP introduces SeLo-Graph, SeLo-Edge and SeLo-Node prompts. Virtual nodes capture longer-range interactions, while low-rank components modulate messages and features on the existing graph.
 
-[ICML 2025 paper](https://proceedings.mlr.press/v267/ai25b.html) · [arXiv](https://arxiv.org/abs/2505.04121) · [Project](https://pku-ov3-lab.github.io/ICML2025-VGP/) · [Code](https://github.com/PKU-OV3-LAB/ICML2025-VGP)
+[ICML 2025 paper](https://proceedings.mlr.press/v267/ai25b.html) · [arXiv](https://arxiv.org/abs/2505.04121) · [Project](https://azx030512.github.io/papers/vgp/) · [Code](https://github.com/PKU-OV3-LAB/ICML2025-VGP)
 
 ## Model and weight availability
 
