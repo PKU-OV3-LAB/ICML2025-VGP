@@ -1,0 +1,703 @@
+{
+  "paper": "Vision Graph Prompting via Semantic Low-Rank Decomposition (VGP)",
+  "venue": "ICML 2025",
+  "source": "https://proceedings.mlr.press/v267/ai25b.html",
+  "metrics": {
+    "vision": "classification accuracy (%) without voting, Pyramid ViG-M pretrained on ImageNet-21k",
+    "graph": "test performance (%), 5-layer GIN pretrained with edge prediction"
+  },
+  "vision_results": {
+    "columns": [
+      "DTD",
+      "CUB-200",
+      "NABirds",
+      "Stanford Dogs",
+      "Oxford Flowers",
+      "Food101",
+      "CIFAR-100",
+      "CIFAR-10",
+      "GTSRB",
+      "SVHN"
+    ],
+    "rows": [
+      {
+        "method": "Full Fine-Tuning",
+        "backbone": "ViG-M",
+        "group": "vig",
+        "scores": [
+          73.5,
+          89.0,
+          82.8,
+          81.4,
+          98.5,
+          87.4,
+          89.2,
+          98.6,
+          98.0,
+          91.7
+        ],
+        "average": 89.0,
+        "reported_average": 89.0
+      },
+      {
+        "method": "Linear probing",
+        "backbone": "ViG-M",
+        "group": "vig",
+        "scores": [
+          66.7,
+          76.2,
+          71.3,
+          71.3,
+          81.4,
+          79.2,
+          67.2,
+          89.4,
+          77.4,
+          65.5
+        ],
+        "average": 74.6,
+        "reported_average": 74.6
+      },
+      {
+        "method": "Adapter",
+        "backbone": "ViG-M",
+        "group": "vig",
+        "scores": [
+          68.3,
+          74.4,
+          76.0,
+          66.8,
+          83.5,
+          84.7,
+          82.6,
+          95.5,
+          93.5,
+          93.1
+        ],
+        "average": 81.8,
+        "reported_average": 81.8
+      },
+      {
+        "method": "VP",
+        "backbone": "ViG-M",
+        "group": "vig",
+        "scores": [
+          67.4,
+          81.1,
+          74.5,
+          72.0,
+          94.3,
+          77.4,
+          78.6,
+          93.1,
+          89.0,
+          83.6
+        ],
+        "average": 81.1,
+        "reported_average": 81.1
+      },
+      {
+        "method": "VPT",
+        "backbone": "ViG-M",
+        "group": "vig",
+        "scores": [
+          71.4,
+          77.3,
+          76.4,
+          73.1,
+          95.3,
+          81.9,
+          76.3,
+          93.2,
+          79.7,
+          82.4
+        ],
+        "average": 80.7,
+        "reported_average": 80.7
+      },
+      {
+        "method": "DAM-VP",
+        "backbone": "ViG-M",
+        "group": "vig",
+        "scores": [
+          71.8,
+          82.6,
+          77.4,
+          74.2,
+          95.9,
+          82.3,
+          81.5,
+          94.9,
+          91.4,
+          85.1
+        ],
+        "average": 83.7,
+        "reported_average": 83.7
+      },
+      {
+        "method": "InsVP",
+        "backbone": "ViG-M",
+        "group": "vig",
+        "scores": [
+          69.8,
+          85.0,
+          78.0,
+          77.0,
+          96.1,
+          84.1,
+          83.3,
+          95.8,
+          87.6,
+          89.4
+        ],
+        "average": 84.6,
+        "reported_average": 84.6
+      },
+      {
+        "method": "VFPT",
+        "backbone": "ViG-M",
+        "group": "vig",
+        "scores": [
+          72.1,
+          82.3,
+          77.2,
+          75.6,
+          95.9,
+          83.2,
+          82.4,
+          95.4,
+          85.4,
+          86.1
+        ],
+        "average": 83.6,
+        "reported_average": 83.6
+      },
+      {
+        "method": "GraphPrompt",
+        "backbone": "ViG-M",
+        "group": "vig",
+        "scores": [
+          63.4,
+          72.5,
+          76.9,
+          69.9,
+          83.6,
+          80.2,
+          81.4,
+          94.2,
+          91.2,
+          92.6
+        ],
+        "average": 80.6,
+        "reported_average": 80.6
+      },
+      {
+        "method": "GPF-Plus",
+        "backbone": "ViG-M",
+        "group": "vig",
+        "scores": [
+          71.0,
+          82.0,
+          77.2,
+          78.2,
+          95.7,
+          82.6,
+          80.9,
+          94.5,
+          90.5,
+          83.1
+        ],
+        "average": 83.6,
+        "reported_average": 83.6
+      },
+      {
+        "method": "VGP (Ours)",
+        "backbone": "ViG-M",
+        "group": "ours",
+        "scores": [
+          74.8,
+          87.4,
+          80.9,
+          81.7,
+          98.2,
+          89.5,
+          89.7,
+          98.3,
+          98.1,
+          96.9
+        ],
+        "average": 89.6,
+        "reported_average": 89.6
+      },
+      {
+        "method": "Full Fine-Tuning",
+        "backbone": "ViT-B",
+        "group": "vit",
+        "scores": [
+          64.3,
+          87.3,
+          82.7,
+          89.4,
+          98.8,
+          84.9,
+          68.9,
+          97.4,
+          97.1,
+          87.4
+        ],
+        "average": 85.8,
+        "reported_average": 85.8
+      },
+      {
+        "method": "VPT",
+        "backbone": "ViT-B",
+        "group": "vit",
+        "scores": [
+          65.8,
+          88.5,
+          84.2,
+          90.2,
+          99.0,
+          83.3,
+          78.8,
+          96.8,
+          90.7,
+          78.1
+        ],
+        "average": 85.5,
+        "reported_average": 85.5
+      },
+      {
+        "method": "DAM-VP",
+        "backbone": "ViT-B",
+        "group": "vit",
+        "scores": [
+          73.1,
+          87.5,
+          82.1,
+          92.3,
+          99.2,
+          86.9,
+          88.1,
+          97.3,
+          90.6,
+          87.9
+        ],
+        "average": 88.5,
+        "reported_average": 88.5
+      },
+      {
+        "method": "AutoVP",
+        "backbone": "ViT-B",
+        "group": "vit",
+        "scores": [
+          62.5,
+          85.4,
+          83.5,
+          90.3,
+          90.4,
+          82.3,
+          77.9,
+          95.2,
+          93.1,
+          92.9
+        ],
+        "average": 85.4,
+        "reported_average": 85.4
+      },
+      {
+        "method": "InsVP",
+        "backbone": "ViT-B",
+        "group": "vit",
+        "scores": [
+          74.5,
+          89.3,
+          84.6,
+          93.6,
+          99.2,
+          89.5,
+          91.3,
+          98.4,
+          96.1,
+          96.1
+        ],
+        "average": 91.3,
+        "reported_average": 91.3
+      }
+    ]
+  },
+  "efficiency": {
+    "columns": [
+      "DTD",
+      "CUB-200",
+      "NABirds",
+      "Stanford Dogs",
+      "Oxford Flowers",
+      "Food101",
+      "CIFAR-100",
+      "CIFAR-10",
+      "GTSRB",
+      "SVHN"
+    ],
+    "full_finetuning": {
+      "trainable_params_m": [
+        48.55,
+        48.71,
+        49.54,
+        48.62,
+        48.61,
+        48.6,
+        48.6,
+        48.51,
+        48.54,
+        48.51
+      ],
+      "average_params_m": 48.68,
+      "flops_g": 8.94
+    },
+    "vgp": {
+      "trainable_params_m": [
+        2.47,
+        2.63,
+        3.46,
+        2.55,
+        2.53,
+        2.53,
+        2.53,
+        2.44,
+        2.47,
+        2.44
+      ],
+      "average_params_m": 2.61,
+      "flops_g": 9.22,
+      "params_reduction_pct": -94.6,
+      "flops_change_pct": 3.1
+    }
+  },
+  "graph_results": {
+    "columns": [
+      "BBBP",
+      "Tox21",
+      "ToxCast",
+      "SIDER",
+      "ClinTox",
+      "MUV",
+      "HIV",
+      "BACE",
+      "PPI"
+    ],
+    "rows": [
+      {
+        "method": "Full Fine-Tuning",
+        "scores": [
+          66.56,
+          78.67,
+          66.29,
+          64.35,
+          69.07,
+          79.67,
+          77.44,
+          80.9,
+          71.54
+        ],
+        "average": 72.72
+      },
+      {
+        "method": "GPPT",
+        "scores": [
+          64.13,
+          66.41,
+          60.34,
+          54.86,
+          59.81,
+          63.05,
+          60.54,
+          70.85,
+          56.23
+        ],
+        "average": 61.8
+      },
+      {
+        "method": "GPPT (w/o ol)",
+        "scores": [
+          69.43,
+          78.91,
+          64.86,
+          60.94,
+          62.15,
+          82.06,
+          73.19,
+          70.31,
+          76.85
+        ],
+        "average": 70.97
+      },
+      {
+        "method": "GraphPrompt",
+        "scores": [
+          69.29,
+          68.09,
+          60.54,
+          58.71,
+          55.37,
+          62.35,
+          59.31,
+          67.7,
+          49.48
+        ],
+        "average": 61.2
+      },
+      {
+        "method": "GPF",
+        "scores": [
+          69.57,
+          79.74,
+          65.65,
+          67.2,
+          69.49,
+          82.86,
+          77.6,
+          81.57,
+          76.98
+        ],
+        "average": 74.51
+      },
+      {
+        "method": "GPF-Plus",
+        "scores": [
+          69.06,
+          80.04,
+          65.94,
+          67.51,
+          68.8,
+          83.13,
+          77.65,
+          81.75,
+          77.0
+        ],
+        "average": 74.54
+      },
+      {
+        "method": "VGP (Ours)",
+        "scores": [
+          71.53,
+          80.11,
+          68.53,
+          65.65,
+          74.21,
+          82.6,
+          80.69,
+          83.59,
+          80.58
+        ],
+        "average": 76.39
+      }
+    ]
+  },
+  "ablation_components": [
+    {
+      "configuration": "Linear probing",
+      "selo_graph": false,
+      "selo_edge": false,
+      "selo_node": false,
+      "CUB": 76.2,
+      "GTSRB": 77.4
+    },
+    {
+      "configuration": "+ SeLo-Graph",
+      "selo_graph": true,
+      "selo_edge": false,
+      "selo_node": false,
+      "CUB": 81.9,
+      "GTSRB": 86.9
+    },
+    {
+      "configuration": "+ SeLo-Edge",
+      "selo_graph": true,
+      "selo_edge": true,
+      "selo_node": false,
+      "CUB": 85.3,
+      "GTSRB": 93.0
+    },
+    {
+      "configuration": "+ SeLo-Node",
+      "selo_graph": true,
+      "selo_edge": true,
+      "selo_node": true,
+      "CUB": 87.4,
+      "GTSRB": 98.1
+    }
+  ],
+  "ablation_rank": [
+    {
+      "rank": 4,
+      "params_m_cub": 1.5,
+      "CUB": 85.8,
+      "CIFAR-100": 89.1,
+      "GTSRB": 97.6,
+      "SVHN": 96.3
+    },
+    {
+      "rank": 8,
+      "params_m_cub": 1.7,
+      "CUB": 86.2,
+      "CIFAR-100": 89.2,
+      "GTSRB": 97.7,
+      "SVHN": 96.5
+    },
+    {
+      "rank": 16,
+      "params_m_cub": 2.1,
+      "CUB": 86.7,
+      "CIFAR-100": 89.5,
+      "GTSRB": 98.0,
+      "SVHN": 96.9
+    },
+    {
+      "rank": 32,
+      "params_m_cub": 2.9,
+      "CUB": 87.4,
+      "CIFAR-100": 89.7,
+      "GTSRB": 98.1,
+      "SVHN": 96.9
+    },
+    {
+      "rank": 64,
+      "params_m_cub": 4.49,
+      "CUB": 87.2,
+      "CIFAR-100": 89.8,
+      "GTSRB": 97.9,
+      "SVHN": 96.7
+    },
+    {
+      "rank": 128,
+      "params_m_cub": 7.69,
+      "CUB": 86.5,
+      "CIFAR-100": 89.6,
+      "GTSRB": 97.8,
+      "SVHN": 96.2
+    },
+    {
+      "rank": 384,
+      "params_m_cub": 20.49,
+      "CUB": 86.1,
+      "CIFAR-100": 89.3,
+      "GTSRB": 97.6,
+      "SVHN": 95.8
+    }
+  ],
+  "datasets": [
+    {
+      "dataset": "DTD",
+      "target": "textures",
+      "categories": 47,
+      "train": 1880,
+      "val": 1880,
+      "test": 1880
+    },
+    {
+      "dataset": "CUB-200",
+      "target": "birds",
+      "categories": 200,
+      "train": 5394,
+      "val": 600,
+      "test": 5794
+    },
+    {
+      "dataset": "NABirds",
+      "target": "birds",
+      "categories": 555,
+      "train": 21536,
+      "val": 2393,
+      "test": 24633
+    },
+    {
+      "dataset": "Stanford Dogs",
+      "target": "dogs",
+      "categories": 120,
+      "train": 10800,
+      "val": 1200,
+      "test": 8580
+    },
+    {
+      "dataset": "Oxford Flowers",
+      "target": "flowers",
+      "categories": 102,
+      "train": 1020,
+      "val": 1020,
+      "test": 6149
+    },
+    {
+      "dataset": "Food101",
+      "target": "food dishes",
+      "categories": 101,
+      "train": 60600,
+      "val": 15150,
+      "test": 25250
+    },
+    {
+      "dataset": "CIFAR-100",
+      "target": "all",
+      "categories": 100,
+      "train": 40000,
+      "val": 10000,
+      "test": 10000
+    },
+    {
+      "dataset": "CIFAR-10",
+      "target": "all",
+      "categories": 10,
+      "train": 40000,
+      "val": 10000,
+      "test": 10000
+    },
+    {
+      "dataset": "GTSRB",
+      "target": "traffic signs",
+      "categories": 43,
+      "train": 21312,
+      "val": 2526,
+      "test": 12630
+    },
+    {
+      "dataset": "SVHN",
+      "target": "numbers",
+      "categories": 10,
+      "train": 58605,
+      "val": 14652,
+      "test": 26032
+    }
+  ],
+  "source_tables": {
+    "vision_results": {
+      "table": 1,
+      "pdf_page": 6,
+      "url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/ai25b/ai25b.pdf#page=6"
+    },
+    "graph_results": {
+      "table": 2,
+      "pdf_page": 7,
+      "url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/ai25b/ai25b.pdf#page=7"
+    },
+    "ablation_components": {
+      "table": 3,
+      "pdf_page": 8,
+      "url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/ai25b/ai25b.pdf#page=8"
+    },
+    "ablation_rank": {
+      "table": 4,
+      "pdf_page": 8,
+      "url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/ai25b/ai25b.pdf#page=8"
+    },
+    "efficiency": {
+      "table": 5,
+      "pdf_page": 12,
+      "url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/ai25b/ai25b.pdf#page=12"
+    },
+    "datasets": {
+      "table": 6,
+      "pdf_page": 12,
+      "url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/ai25b/ai25b.pdf#page=12"
+    }
+  }
+}

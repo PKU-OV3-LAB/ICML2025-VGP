@@ -1,0 +1,59 @@
+{
+  "publication": "Vision Graph Prompting via Semantic Low-Rank Decomposition",
+  "passages": [
+    {
+      "section": "Abstract",
+      "page": 1,
+      "source": "paper.pdf#page=1",
+      "text": "Vision GNN (ViG) demonstrates superior performance by representing images as graph structures, providing a more natural way to capture irregular semantic patterns beyond traditional grid or sequence-based representations. To efficiently adapt ViG to downstream tasks, parameter-efficient fine-tuning techniques like visual prompting become increasingly essential. However, existing prompting methods are primarily designed for Transformer-based models, neglecting the rich topological relationships among nodes and edges in graph-based representations, limiting their capacity to model complex semantics."
+    },
+    {
+      "section": "Abstract",
+      "page": 1,
+      "source": "paper.pdf#page=1",
+      "text": "In this paper, we propose Vision Graph Prompting (VGP), a novel framework tailored for vision graph structures. Our core insight reveals that semantically connected components in the graph exhibit low-rank properties. Building on this observation, we introduce a semantic low-rank prompting method that decomposes low-rank semantic features and integrates them with prompts on vision graph topologies, capturing both global structural patterns and fine-grained semantic dependencies. Extensive experiments demonstrate our method significantly improves ViG’s transfer performance on diverse downstream tasks, achieving results comparable to full fine-tuning while maintaining parameter efficiency."
+    },
+    {
+      "section": "Vision graph structure",
+      "page": 4,
+      "source": "paper.pdf#page=4",
+      "text": "The vision graph consists of feature nodes and topological edges, where nodes correspond to local image patches, and edges capture semantic relationships between local regions."
+    },
+    {
+      "section": "Vision graph structure",
+      "page": 3,
+      "source": "paper.pdf#page=3",
+      "text": "Transformer-centric methods overlook the rich topological relationships inherent in graph-based representations, failing to exploit the structured semantic information encoded in nodes and edges."
+    },
+    {
+      "section": "Principal component analysis",
+      "page": 3,
+      "source": "paper.pdf#page=3",
+      "text": "Semantically connected vision graph nodes, with diverse local intrinsic properties, share common PCA components, suggesting that the semantic information within vision graphs predominantly resides in the low-rank components of the latent feature space."
+    },
+    {
+      "section": "Method",
+      "page": 8,
+      "source": "paper.pdf#page=8",
+      "text": "Our Vision Graph Prompting (VGP) integrates three key components: SeLo-Graph Prompt, SeLo-Edge Prompt, and SeLo-Node Prompt. As a parameter-efficient fine-tuning strategy, VGP freezes entire backbone parameters and optimizes only the prompts alongside a shallow downstream head."
+    },
+    {
+      "section": "SeLo-Graph Prompt",
+      "page": 4,
+      "source": "paper.pdf#page=4",
+      "text": "To effectively model global semantic dependencies within vision graph structures, we propose SeLo-Graph Prompt, a set of trainable virtual nodes that dynamically establish edges with existing nodes, enhancing long-range semantic interactions and enriching the contextual understanding of the graph."
+    },
+    {
+      "section": "SeLo-Edge Prompt",
+      "page": 5,
+      "source": "paper.pdf#page=5",
+      "text": "To leverage the contextual information embedded in these topological connections, we introduce an edge-level prompt, incorporating a semantic low-rank decomposition strategy. This design strategically filters out high-frequency local details, which often introduce noise, while promoting the propagation of semantic features from neighboring nodes to central nodes."
+    },
+    {
+      "section": "SeLo-Node Prompt",
+      "page": 5,
+      "source": "paper.pdf#page=5",
+      "text": "To better exploit this inherent duality, we propose a node-level prompt that explicitly decouples the intrinsic and semantic components via semantic low-rank decomposition, enabling finer control over the interaction between local and global information."
+    }
+  ]
+}

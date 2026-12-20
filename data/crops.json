@@ -1,0 +1,217 @@
+{
+  "pdf": "paper.pdf",
+  "pdf_sha256": "dc28a3b154b93ed57972e817e1ba72f1932986077d5275f937143c99301a92b1",
+  "dpi": 360,
+  "coordinate_system": "PDF points, origin at upper left",
+  "objects": [
+    {
+      "id": "fig-1",
+      "label": "Figure 1",
+      "title": "Graph neighbors, PCA and t-SNE",
+      "alt": "A center patch and its graph neighbors form a cluster in the t-SNE plot.",
+      "page": 1,
+      "bbox_pts": [
+        304,
+        170,
+        546,
+        455
+      ],
+      "image": "assets/paper/fig-1.png",
+      "pixels": [
+        1210,
+        1425
+      ],
+      "sha256": "4dfccfc19f1e5d639ae1e91a35093d89f91e701fd632abc5775f7f1a15a5ea64"
+    },
+    {
+      "id": "fig-2",
+      "label": "Figure 2",
+      "title": "Graph neighborhoods in CUB and Oxford Flowers",
+      "alt": "Image patches and PCA projections on birds and flowers. Red stars mark center patches and blue points mark graph neighbors.",
+      "page": 3,
+      "bbox_pts": [
+        52,
+        64,
+        545,
+        327
+      ],
+      "image": "assets/paper/fig-2.png",
+      "pixels": [
+        2465,
+        1315
+      ],
+      "sha256": "c286d5c001c02d771dff4b27a7c9616ac8e5106f2e07b30397569b496625903b"
+    },
+    {
+      "id": "fig-3",
+      "label": "Figure 3",
+      "title": "The three semantic low-rank prompts",
+      "alt": "The published method diagram shows the virtual nodes, edge propagation, and node feature update in a frozen ViG block.",
+      "page": 4,
+      "bbox_pts": [
+        52,
+        64,
+        545,
+        336
+      ],
+      "image": "assets/paper/fig-3.png",
+      "pixels": [
+        2465,
+        1360
+      ],
+      "sha256": "bd6a3ad4a82120323e678106868c63430983dfdb18e6d7daf3a9d3f3d9ab50f9"
+    },
+    {
+      "id": "fig-4",
+      "label": "Figure 4",
+      "title": "Node and edge blending factors",
+      "alt": "Classification accuracy at different blending factors \u03b1 and \u03b2. The plots retain the red stars from the publication.",
+      "page": 8,
+      "bbox_pts": [
+        303,
+        64,
+        546,
+        208
+      ],
+      "image": "assets/paper/fig-4.png",
+      "pixels": [
+        1215,
+        720
+      ],
+      "sha256": "6b91e4c2fbd473880cc1542073dfe8f6fef6461ff0316149808a36ec93bb8482"
+    },
+    {
+      "id": "fig-5",
+      "label": "Figure 5",
+      "title": "Principal component spectra",
+      "alt": "Patch neighborhoods and coefficient magnitudes on CUB and Oxford Flowers, plotted against PCA component index.",
+      "page": 13,
+      "bbox_pts": [
+        52,
+        74,
+        546,
+        706
+      ],
+      "image": "assets/paper/fig-5.png",
+      "pixels": [
+        2470,
+        3160
+      ],
+      "sha256": "f4887066c1f6942047f6a3b69845d3a8f2f91248c0ace6eabfb0c71f54955957"
+    },
+    {
+      "id": "table-1",
+      "label": "Table 1",
+      "title": "Image classification",
+      "alt": "On ViG-M, mean accuracy is 89.6% for VGP, 89.0% for full fine-tuning, and 84.6% for InsVP. The ViT-B block uses a different backbone.",
+      "page": 6,
+      "bbox_pts": [
+        52,
+        64,
+        546,
+        336
+      ],
+      "image": "assets/paper/table-1.png",
+      "pixels": [
+        2470,
+        1360
+      ],
+      "sha256": "30b6354da57124408616e3ac78007544074e14cc7d0ac3107144170de06c8c06"
+    },
+    {
+      "id": "table-2",
+      "label": "Table 2",
+      "title": "Chemistry and biology benchmarks",
+      "alt": "Published scores on nine graph benchmarks. Means are 76.39 for VGP, 74.54 for GPF-Plus, and 72.72 for full fine-tuning.",
+      "page": 7,
+      "bbox_pts": [
+        52,
+        64,
+        546,
+        201
+      ],
+      "image": "assets/paper/table-2.png",
+      "pixels": [
+        2470,
+        685
+      ],
+      "sha256": "d92d08175b71f67c635c592a11d5162ebd109e8d8f6c4159d8da3b457005438e"
+    },
+    {
+      "id": "table-3",
+      "label": "Table 3",
+      "title": "Component ablation",
+      "alt": "Adding the graph, edge, and node prompts successively raises accuracy on CUB and GTSRB.",
+      "page": 8,
+      "bbox_pts": [
+        52,
+        69,
+        294,
+        186
+      ],
+      "image": "assets/paper/table-3.png",
+      "pixels": [
+        1210,
+        585
+      ],
+      "sha256": "983013e70f8139346fbc9fef52dc4a7b04c56b997affb04e2c92d7de71cec541"
+    },
+    {
+      "id": "table-4",
+      "label": "Table 4",
+      "title": "Prompt rank",
+      "alt": "Ranks from 4 to 384, with trainable parameter counts reported for CUB. The paper selects rank 32.",
+      "page": 8,
+      "bbox_pts": [
+        52,
+        200,
+        294,
+        357
+      ],
+      "image": "assets/paper/table-4.png",
+      "pixels": [
+        1210,
+        785
+      ],
+      "sha256": "05be06e2423fb14b1ef4d6830726e25af3424a3c2cebc30e38b8e9e78e08b448"
+    },
+    {
+      "id": "table-5",
+      "label": "Table 5",
+      "title": "Trainable parameters and inference cost",
+      "alt": "On ViG-M, VGP trains 2.61M parameters on average versus 48.68M for full fine-tuning. Inference FLOPs increase from 8.94G to 9.22G.",
+      "page": 12,
+      "bbox_pts": [
+        52,
+        382,
+        546,
+        491
+      ],
+      "image": "assets/paper/table-5.png",
+      "pixels": [
+        2470,
+        545
+      ],
+      "sha256": "d2a9183d464e102d3cd9dc690fe5b51aa8ebcf57b2a57bb4799f58fcd782d240"
+    },
+    {
+      "id": "table-6",
+      "label": "Table 6",
+      "title": "Vision dataset splits",
+      "alt": "Recognition target, category count and train, validation and test set sizes for each of the ten vision datasets.",
+      "page": 12,
+      "bbox_pts": [
+        80,
+        510,
+        516,
+        715
+      ],
+      "image": "assets/paper/table-6.png",
+      "pixels": [
+        2180,
+        1025
+      ],
+      "sha256": "c172542d7a93123de78ea344d880e8e6e6fde1dfea9f4461fe8e5e682432d698"
+    }
+  ]
+}

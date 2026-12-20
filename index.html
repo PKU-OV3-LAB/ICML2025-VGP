@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Vision Graph Prompting via Semantic Low-Rank Decomposition | ICML 2025</title><meta content="In this paper, we propose Vision Graph Prompting (VGP), a novel framework tailored for vision graph structures. Our core insight reveals that semantically connected components in the graph exhibit low-rank properties." name="description"/><meta content="Vision GNN, visual prompting, graph prompting, parameter-efficient fine-tuning, semantic low-rank decomposition, image classification" name="keywords"/>
+<link href="https://pku-ov3-lab.github.io/ICML2025-VGP/" rel="canonical"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Vision Graph Prompting via Semantic Low-Rank Decomposition | ICML 2025" property="og:title"/><meta content="In this paper, we propose Vision Graph Prompting (VGP), a novel framework tailored for vision graph structures. Our core insight reveals that semantically connected components in the graph exhibit low-rank properties." property="og:description"/><meta content="https://pku-ov3-lab.github.io/ICML2025-VGP/" property="og:url"/><meta content="https://pku-ov3-lab.github.io/ICML2025-VGP/assets/paper/fig-2.png" property="og:image"/><meta content="summary_large_image" name="twitter:card"/><meta content="https://pku-ov3-lab.github.io/ICML2025-VGP/assets/paper/fig-2.png" name="twitter:image"/>
+<meta content="Vision Graph Prompting via Semantic Low-Rank Decomposition" name="citation_title"/>
+<meta content="Zixiang Ai" name="citation_author"/>
+<meta content="Zichen Liu" name="citation_author"/>
+<meta content="Jiahuan Zhou" name="citation_author"/>
+<meta content="Proceedings of the 42nd International Conference on Machine Learning" name="citation_conference_title"/>
+<meta content="2025/07/13" name="citation_publication_date"/>
+<meta content="267" name="citation_volume"/>
+<meta content="809" name="citation_firstpage"/>
+<meta content="821" name="citation_lastpage"/>
+<meta content="PMLR" name="citation_publisher"/>
+<meta content="https://pku-ov3-lab.github.io/ICML2025-VGP/paper.pdf" name="citation_pdf_url"/>
+<meta content="2505.04121" name="citation_arxiv_id"/>
+<link href="paper.json" rel="alternate" title="Paper and evidence" type="application/json"/><link href="citations.bib" rel="alternate" title="Bibliography" type="application/x-bibtex"/><link href="llms.txt" rel="alternate" title="Research summary" type="text/plain"/>
+<link href="assets/favicon.svg" rel="icon"/><link href="assets/style.css" rel="stylesheet"/><script defer="" src="assets/site.js"></script><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "url": "https://pku-ov3-lab.github.io/ICML2025-VGP/",
+      "name": "Vision Graph Prompting via Semantic Low-Rank Decomposition | ICML 2025",
+      "mainEntity": {
+        "@id": "https://proceedings.mlr.press/v267/ai25b.html#article"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://proceedings.mlr.press/v267/ai25b.html#article",
+      "name": "Vision Graph Prompting via Semantic Low-Rank Decomposition",
+      "headline": "Vision Graph Prompting via Semantic Low-Rank Decomposition",
+      "alternateName": "VGP",
+      "url": "https://proceedings.mlr.press/v267/ai25b.html",
+      "sameAs": [
+        "https://arxiv.org/abs/2505.04121",
+        "https://openreview.net/forum?id=rsegDeiPt9"
+      ],
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Zixiang Ai",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Wangxuan Institute of Computer Technology, Peking University"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Zichen Liu",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Wangxuan Institute of Computer Technology, Peking University"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Jiahuan Zhou",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Wangxuan Institute of Computer Technology, Peking University"
+          }
+        }
+      ],
+      "datePublished": "2025-07-13",
+      "pageStart": "809",
+      "pageEnd": "821",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "volumeNumber": "267",
+        "isPartOf": {
+          "@type": "CreativeWorkSeries",
+          "name": "Proceedings of Machine Learning Research"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PMLR"
+      },
+      "abstract": "Vision GNN (ViG) demonstrates superior performance by representing images as graph structures, providing a more natural way to capture irregular semantic patterns beyond traditional grid or sequence-based representations. To efficiently adapt ViG to downstream tasks, parameter-efficient fine-tuning techniques like visual prompting become increasingly essential. However, existing prompting methods are primarily designed for Transformer-based models, neglecting the rich topological relationships among nodes and edges in graph-based representations, limiting their capacity to model complex semantics. In this paper, we propose Vision Graph Prompting (VGP), a novel framework tailored for vision graph structures. Our core insight reveals that semantically connected components in the graph exhibit low-rank properties. Building on this observation, we introduce a semantic low-rank prompting method that decomposes low-rank semantic features and integrates them with prompts on vision graph topologies, capturing both global structural patterns and fine-grained semantic dependencies. Extensive experiments demonstrate our method significantly improves ViG’s transfer performance on diverse downstream tasks, achieving results comparable to full fine-tuning while maintaining parameter efficiency.",
+      "keywords": [
+        "Vision GNN",
+        "visual prompting",
+        "graph prompting",
+        "parameter-efficient fine-tuning",
+        "semantic low-rank decomposition",
+        "image classification"
+      ],
+      "encoding": {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/ai25b/ai25b.pdf"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "codeRepository": "https://github.com/PKU-OV3-LAB/ICML2025-VGP",
+      "name": "VGP",
+      "citation": {
+        "@id": "https://proceedings.mlr.press/v267/ai25b.html#article"
+      }
+    }
+  ]
+}
+</script></head><body><a class="skip" href="#main">Skip to content</a><header class="mast"><a class="lab" href="#main">OV<sup>3</sup> Lab</a><nav aria-label="Page navigation"><a href="#method">Method</a><a href="#results">Results</a><a href="experiments.html">Figures &amp; tables</a><a href="#citation">BibTeX</a></nav></header><main id="main"><div class="hero"><p class="venue">ICML 2025</p><h1>Vision Graph Prompting via Semantic Low-Rank Decomposition</h1>
+<p class="authors"><a href="https://azx030512.github.io/">Zixiang Ai</a><span>Zichen Liu</span><a href="https://zhoujiahuan1991.github.io/">Jiahuan Zhou<sup>*</sup></a></p><p class="aff">Wangxuan Institute of Computer Technology, Peking University</p><p class="correspond">* Corresponding author</p>
+<nav aria-label="Publication resources" class="resources"><a href="https://proceedings.mlr.press/v267/ai25b.html">Paper ↗</a><a href="https://github.com/PKU-OV3-LAB/ICML2025-VGP">Code ↗</a><a href="https://arxiv.org/abs/2505.04121">arXiv ↗</a><a href="#weights">Weights</a><a href="#citation">BibTeX</a></nav>
+</div><section class="abstract-copy" id="abstract"><h2>Abstract</h2><p data-pdf-page="1">Vision GNN (ViG) demonstrates superior performance by representing images as graph structures, providing a more natural way to capture irregular semantic patterns beyond traditional grid or sequence-based representations. To efficiently adapt ViG to downstream tasks, parameter-efficient fine-tuning techniques like visual prompting become increasingly essential. However, existing prompting methods are primarily designed for Transformer-based models, neglecting the rich topological relationships among nodes and edges in graph-based representations, limiting their capacity to model complex semantics.</p><p data-pdf-page="1">In this paper, we propose Vision Graph Prompting (VGP), a novel framework tailored for vision graph structures. Our core insight reveals that semantically connected components in the graph exhibit low-rank properties. Building on this observation, we introduce a semantic low-rank prompting method that decomposes low-rank semantic features and integrates them with prompts on vision graph topologies, capturing both global structural patterns and fine-grained semantic dependencies. Extensive experiments demonstrate our method significantly improves ViG’s transfer performance on diverse downstream tasks, achieving results comparable to full fine-tuning while maintaining parameter efficiency.</p></section><div class="opening-figure"><figure class="paper-object" id="main-fig-2"><a aria-label="Open Figure 2 at full resolution" class="scan" href="assets/paper/fig-2.png"><img alt="Figure 2. Image patches and PCA projections on birds and flowers. Red stars mark center patches and blue points mark graph neighbors." fetchpriority="high" height="1315" src="assets/paper/fig-2.png" width="2465"/></a><figcaption><span>Figure 2 · <a href="paper.pdf#page=3">PDF p. 3</a></span><a href="assets/paper/fig-2.png">Full resolution <span aria-hidden="true">↗</span></a></figcaption></figure></div>
+
+<section id="observation"><h2>Vision graph structure</h2>
+<p data-pdf-page="4">The vision graph consists of feature nodes and topological edges, where nodes correspond to local image patches, and edges capture semantic relationships between local regions.</p>
+<p data-pdf-page="3">Transformer-centric methods overlook the rich topological relationships inherent in graph-based representations, failing to exploit the structured semantic information encoded in nodes and edges.</p>
+<div class="reading-pair"><div><h3>Principal component analysis</h3><p data-pdf-page="3">Semantically connected vision graph nodes, with diverse local intrinsic properties, share common PCA components, suggesting that the semantic information within vision graphs predominantly resides in the low-rank components of the latent feature space.</p><p>In the appendix analysis, the estimated effective rank is about 50 on CUB and 60 on Flowers at an error threshold of 0.25, compared with 768 feature dimensions. This is an observation about the features. VGP’s prompt rank is chosen separately by ablation.</p><a href="experiments.html#fig-5">Inspect the PCA spectra in Figure 5 →</a></div><figure class="paper-object portrait" id="main-fig-1"><a aria-label="Open Figure 1 at full resolution" class="scan" href="assets/paper/fig-1.png"><img alt="Figure 1. A center patch and its graph neighbors form a cluster in the t-SNE plot." height="1425" loading="lazy" src="assets/paper/fig-1.png" width="1210"/></a><figcaption><span>Figure 1 · <a href="paper.pdf#page=1">PDF p. 1</a></span><a href="assets/paper/fig-1.png">Full resolution <span aria-hidden="true">↗</span></a></figcaption></figure></div>
+</section>
+<section id="method"><h2>Method</h2><p data-pdf-page="8">Our Vision Graph Prompting (VGP) integrates three key components: SeLo-Graph Prompt, SeLo-Edge Prompt, and SeLo-Node Prompt. As a parameter-efficient fine-tuning strategy, VGP freezes entire backbone parameters and optimizes only the prompts alongside a shallow downstream head.</p>
+<figure class="paper-object" id="main-fig-3"><a aria-label="Open Figure 3 at full resolution" class="scan" href="assets/paper/fig-3.png"><img alt="Figure 3. The published method diagram shows the virtual nodes, edge propagation, and node feature update in a frozen ViG block." height="1360" loading="lazy" src="assets/paper/fig-3.png" width="2465"/></a><figcaption><span>Figure 3 · <a href="paper.pdf#page=4">PDF p. 4</a></span><a href="assets/paper/fig-3.png">Full resolution <span aria-hidden="true">↗</span></a></figcaption></figure>
+<h3>SeLo-Graph Prompt</h3><p data-pdf-page="4">To effectively model global semantic dependencies within vision graph structures, we propose SeLo-Graph Prompt, a set of trainable virtual nodes that dynamically establish edges with existing nodes, enhancing long-range semantic interactions and enriching the contextual understanding of the graph.</p>
+<h3>SeLo-Edge Prompt</h3><p data-pdf-page="5">To leverage the contextual information embedded in these topological connections, we introduce an edge-level prompt, incorporating a semantic low-rank decomposition strategy. This design strategically filters out high-frequency local details, which often introduce noise, while promoting the propagation of semantic features from neighboring nodes to central nodes.</p>
+<h3>SeLo-Node Prompt</h3><p data-pdf-page="5">To better exploit this inherent duality, we propose a node-level prompt that explicitly decouples the intrinsic and semantic components via semantic low-rank decomposition, enabling finer control over the interaction between local and global information.</p>
+<details><summary>Training settings and evaluation protocol</summary><p>Vision experiments use Pyramid ViG-M pretrained on ImageNet-21k. The paper reports AdamW with a learning rate of 0.001, weight decay of 0.05 and cosine annealing, with 100 training epochs and 10 additional probing epochs. Main experiments use rank 32 and α = β = 0.2. The ten image datasets and their splits are listed in <a href="experiments.html#table-6">Table 6</a>.</p><p>For graph prediction, the backbone is a 5-layer GIN pretrained by edge prediction. Molecular datasets use scaffold splits and the protein task uses a species split. These results use a different backbone and task suite from image classification.</p></details><p class="source-row"><a class="paper-source" href="paper.pdf#page=4">Method in the paper · pp. 4–5</a></p></section>
+<section id="results"><h2>Results</h2><h3>Transfer to ten image classification datasets</h3><p>On the same Pyramid ViG-M backbone, VGP averages <b>89.6% accuracy</b>, compared with 89.0% for full fine-tuning and 84.6% for InsVP, the strongest prior prompting method by mean accuracy. The gain over InsVP holds on every dataset tested. The ViT-B rows in Table 1 give a separate reference and should be read within that backbone.</p>
+<figure class="paper-object" id="main-table-1"><a aria-label="Open Table 1 at full resolution" class="scan" href="assets/paper/table-1.png"><img alt="Table 1. On ViG-M, mean accuracy is 89.6% for VGP, 89.0% for full fine-tuning, and 84.6% for InsVP. The ViT-B block uses a different backbone." height="1360" loading="lazy" src="assets/paper/table-1.png" width="2470"/></a><figcaption><span>Table 1 · <a href="paper.pdf#page=6">PDF p. 6</a></span><a href="assets/paper/table-1.png">Full resolution <span aria-hidden="true">↗</span></a></figcaption></figure>
+<p>Full fine-tuning remains stronger on CUB-200, NABirds, Oxford Flowers and CIFAR-10. VGP scores higher on the other six datasets, with its largest margin on SVHN.</p>
+<h3>Trainable parameters and FLOPs</h3><p>For a new task, VGP trains <b>2.61M parameters</b> on average, compared with 48.68M for full fine-tuning. A backbone can be shared while each task keeps its own prompts and head. This saving does not translate into lower inference FLOPs: the added prompt operations take the reported cost from 8.94G to 9.22G. The trainable count varies from 2.44M to 3.46M across tasks because the classification head changes with the number of classes.</p>
+<figure class="paper-object" id="main-table-5"><a aria-label="Open Table 5 at full resolution" class="scan" href="assets/paper/table-5.png"><img alt="Table 5. On ViG-M, VGP trains 2.61M parameters on average versus 48.68M for full fine-tuning. Inference FLOPs increase from 8.94G to 9.22G." height="545" loading="lazy" src="assets/paper/table-5.png" width="2470"/></a><figcaption><span>Table 5 · <a href="paper.pdf#page=12">PDF p. 12</a></span><a href="assets/paper/table-5.png">Full resolution <span aria-hidden="true">↗</span></a></figcaption></figure>
+<h3>Transfer beyond image graphs</h3><p>On eight molecular benchmarks and the PPI protein function benchmark, VGP averages 76.39 with a 5-layer GIN, versus 74.54 for GPF-Plus and 72.72 for full fine-tuning. VGP leads on seven of nine tasks. GPF-Plus remains stronger on SIDER and MUV, so the relative advantage depends on the downstream graph task.</p><figure class="paper-object" id="main-table-2"><a aria-label="Open Table 2 at full resolution" class="scan" href="assets/paper/table-2.png"><img alt="Table 2. Published scores on nine graph benchmarks. Means are 76.39 for VGP, 74.54 for GPF-Plus, and 72.72 for full fine-tuning." height="685" loading="lazy" src="assets/paper/table-2.png" width="2470"/></a><figcaption><span>Table 2 · <a href="paper.pdf#page=7">PDF p. 7</a></span><a href="assets/paper/table-2.png">Full resolution <span aria-hidden="true">↗</span></a></figcaption></figure>
+<h3>Component and rank ablations</h3><p>Starting from linear probing, adding virtual nodes improves both CUB and GTSRB. Adding edge messages and then the node prompt improves both again. This cumulative experiment supports using the three together, but does not isolate every pairwise interaction. The rank study finds that increasing the rank beyond 32 adds parameters without a consistent gain across datasets.</p>
+<details><summary>Component, rank and blending-factor ablations</summary><div class="double"><figure class="paper-object" id="main-table-3"><a aria-label="Open Table 3 at full resolution" class="scan" href="assets/paper/table-3.png"><img alt="Table 3. Adding the graph, edge, and node prompts successively raises accuracy on CUB and GTSRB." height="585" loading="lazy" src="assets/paper/table-3.png" width="1210"/></a><figcaption><span>Table 3 · <a href="paper.pdf#page=8">PDF p. 8</a></span><a href="assets/paper/table-3.png">Full resolution <span aria-hidden="true">↗</span></a></figcaption></figure><figure class="paper-object" id="main-table-4"><a aria-label="Open Table 4 at full resolution" class="scan" href="assets/paper/table-4.png"><img alt="Table 4. Ranks from 4 to 384, with trainable parameter counts reported for CUB. The paper selects rank 32." height="785" loading="lazy" src="assets/paper/table-4.png" width="1210"/></a><figcaption><span>Table 4 · <a href="paper.pdf#page=8">PDF p. 8</a></span><a href="assets/paper/table-4.png">Full resolution <span aria-hidden="true">↗</span></a></figcaption></figure></div><p>The blending-factor sweeps place the best observed settings near 0.2. Both the shape of the curves and the rank-specific exceptions are visible in the original plots and tables.</p><figure class="paper-object" id="main-fig-4"><a aria-label="Open Figure 4 at full resolution" class="scan" href="assets/paper/fig-4.png"><img alt="Figure 4. Classification accuracy at different blending factors α and β. The plots retain the red stars from the publication." height="720" loading="lazy" src="assets/paper/fig-4.png" width="1215"/></a><figcaption><span>Figure 4 · <a href="paper.pdf#page=8">PDF p. 8</a></span><a href="assets/paper/fig-4.png">Full resolution <span aria-hidden="true">↗</span></a></figcaption></figure></details></section>
+<section id="scope"><h2>Related methods and scope</h2><p><b>Visual prompting.</b> VPT learns prompt tokens for a Transformer, while input-level methods alter the image presented to the backbone. VGP instead operates inside a ViG block. For a comparison about graph topology, the relevant controls are the methods evaluated on ViG-M in Table 1, including GraphPrompt and GPF-Plus.</p><p><b>Graph prompting.</b> GraphPrompt, GPF and GPF-Plus provide baselines for adapting graph models. VGP’s distinguishing choice is to use low-rank semantics at all three levels, motivated by the observed structure of image patches. The GIN experiment tests whether that design also transfers to non-image graphs.</p><p><b>Evaluation scope.</b> The visual experiments evaluate image classification on Pyramid ViG-M. A separate study tests molecular property and protein function prediction with a 5-layer GIN. Detection, segmentation and depth estimation were not evaluated.</p></section>
+<section id="weights"><h2>Code and weights</h2><p>The <a href="https://github.com/PKU-OV3-LAB/ICML2025-VGP">official implementation</a> contains the training code. For image experiments, start from the <a href="https://github.com/huawei-noah/Efficient-AI-Backbones/releases/download/pyramid-vig/pvig_m_im21k_90e.pth">ImageNet-21k Pyramid ViG-M backbone</a>. The <a href="https://github.com/zhoujiahuan1991/ICML2025-VGP/releases/tag/pre-trained-weights">GIN release in the original repository</a> supplies separate pretrained weights for chemistry and biology. These downloads initialize the backbones, rather than providing task-specific VGP prompts.</p></section>
+<section id="citation"><h2>Citation</h2><pre aria-label="BibTeX" id="entry"><code>@InProceedings{pmlr-v267-ai25b,
+  title = {Vision Graph Prompting via Semantic Low-Rank Decomposition},
+  author = {Ai, Zixiang and Liu, Zichen and Zhou, Jiahuan},
+  booktitle = {Proceedings of the 42nd International Conference on Machine Learning},
+  pages = {809--821},
+  year = {2025},
+  editor = {Singh, Aarti and Fazel, Maryam and Hsu, Daniel and Lacoste-Julien, Simon and Berkenkamp, Felix and Maharaj, Tegan and Wagstaff, Kiri and Zhu, Jerry},
+  volume = {267},
+  series = {Proceedings of Machine Learning Research},
+  month = {13--19 Jul},
+  publisher = {PMLR},
+  pdf = {https://raw.githubusercontent.com/mlresearch/v267/main/assets/ai25b/ai25b.pdf},
+  url = {https://proceedings.mlr.press/v267/ai25b.html}
+}</code></pre>
+<div class="bib-tools"><a download="" href="citations.bib">Download .bib</a><button hidden="" id="copy" type="button">Copy BibTeX</button><span aria-live="polite" id="copy-status"></span></div></section></main><footer><span>OV<sup>3</sup> Lab · Peking University</span><nav aria-label="Research files"><a href="paper.json">Paper JSON</a><a href="data/results.json">Results JSON</a><a href="llms.txt">Plain text</a></nav></footer></body></html>

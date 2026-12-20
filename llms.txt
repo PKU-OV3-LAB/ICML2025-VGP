@@ -1,0 +1,24 @@
+# Vision Graph Prompting via Semantic Low-Rank Decomposition
+
+Zixiang Ai, Zichen Liu, Jiahuan Zhou. ICML 2025.
+
+## Abstract
+
+Vision GNN (ViG) demonstrates superior performance by representing images as graph structures, providing a more natural way to capture irregular semantic patterns beyond traditional grid or sequence-based representations. To efficiently adapt ViG to downstream tasks, parameter-efficient fine-tuning techniques like visual prompting become increasingly essential. However, existing prompting methods are primarily designed for Transformer-based models, neglecting the rich topological relationships among nodes and edges in graph-based representations, limiting their capacity to model complex semantics. In this paper, we propose Vision Graph Prompting (VGP), a novel framework tailored for vision graph structures. Our core insight reveals that semantically connected components in the graph exhibit low-rank properties. Building on this observation, we introduce a semantic low-rank prompting method that decomposes low-rank semantic features and integrates them with prompts on vision graph topologies, capturing both global structural patterns and fine-grained semantic dependencies. Extensive experiments demonstrate our method significantly improves ViG’s transfer performance on diverse downstream tasks, achieving results comparable to full fine-tuning while maintaining parameter efficiency.
+
+## Evidence
+
+- At an error threshold of 0.25, the estimated effective ranks are about 50 on CUB and 60 on Flowers out of 768 feature dimensions. This estimate is distinct from the learned prompt configuration, which uses rank 32. [fig-5](https://pku-ov3-lab.github.io/ICML2025-VGP/experiments.html#fig-5), [table-4](https://pku-ov3-lab.github.io/ICML2025-VGP/experiments.html#table-4)
+- On ten vision datasets, VGP averages 89.6% classification accuracy versus 89.0% for full fine-tuning and 84.6% for InsVP on Pyramid ViG-M. [table-1](https://pku-ov3-lab.github.io/ICML2025-VGP/experiments.html#table-1)
+- With the same ViG-M backbone, VGP uses 2.61M trainable parameters versus 48.68M for full fine-tuning; inference FLOPs are 9.22G versus 8.94G. [table-5](https://pku-ov3-lab.github.io/ICML2025-VGP/experiments.html#table-5)
+- On nine graph benchmarks with a 5-layer GIN, VGP averages 76.39 versus 74.54 for GPF-Plus and 72.72 for full fine-tuning. [table-2](https://pku-ov3-lab.github.io/ICML2025-VGP/experiments.html#table-2)
+- ViT-B and ViG-M are separate backbone groups. Full fine-tuning is higher on four of the ten vision datasets; on the graph suite, GPF-Plus leads on SIDER and MUV. [table-1](https://pku-ov3-lab.github.io/ICML2025-VGP/experiments.html#table-1), [table-2](https://pku-ov3-lab.github.io/ICML2025-VGP/experiments.html#table-2)
+
+## Sources
+
+- [Publication record](https://proceedings.mlr.press/v267/ai25b.html)
+- [BibTeX](https://pku-ov3-lab.github.io/ICML2025-VGP/citations.bib)
+- [Code](https://github.com/PKU-OV3-LAB/ICML2025-VGP)
+- [Results with protocols](https://pku-ov3-lab.github.io/ICML2025-VGP/data/results.json)
+- [Paper metadata](https://pku-ov3-lab.github.io/ICML2025-VGP/paper.json)
+- [Original figures and tables](https://pku-ov3-lab.github.io/ICML2025-VGP/experiments.html)
